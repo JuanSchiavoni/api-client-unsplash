@@ -17,13 +17,13 @@ valores semánticos, solo los reorganiza/extrae para encajar en el contrato de s
 
 ## 2. Alcance (scope)
 
-- ✅ Lectura de metadatos públicos de **una foto** de Unsplash a partir de su ID.
-- ✅ Soporte de **multi-ingest**: el API client puede recibir un array JSON con varios
+-  Lectura de metadatos públicos de **una foto** de Unsplash a partir de su ID.
+-  Soporte de **multi-ingest**: el API client puede recibir un array JSON con varios
   IDs/URLs y devolver un array de resultados (uno por recurso).
-- ✅ Salida en JSON por `stdout`, errores y logs por `stderr`.
-- ❌ No realiza búsquedas (`/search/photos`), no descarga imágenes binarias, no
+-  Salida en JSON por `stdout`, errores y logs por `stderr`.
+-  No realiza búsquedas (`/search/photos`), no descarga imágenes binarias, no
   escribe/actualiza nada en Unsplash (no usa scopes de escritura).
-- ❌ No maneja autenticación de usuario (OAuth de usuario final). Solo
+-  No maneja autenticación de usuario (OAuth de usuario final). Solo
   autenticación de aplicación (Client-ID / Access Key), que alcanza para
   endpoints públicos de lectura.
 
